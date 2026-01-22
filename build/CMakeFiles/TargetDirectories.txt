@@ -1,0 +1,3 @@
+/home/alessandro/Desktop/CPP-fun/dbt_project/build/CMakeFiles/dbt_recon.dir
+/home/alessandro/Desktop/CPP-fun/dbt_project/build/CMakeFiles/edit_cache.dir
+/home/alessandro/Desktop/CPP-fun/dbt_project/build/CMakeFiles/rebuild_cache.dir
