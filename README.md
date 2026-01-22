@@ -128,13 +128,6 @@ Each module is isolated and can be replaced independently.
 
 ---
 
-## License
-
-You may choose any license you prefer (MIT recommended).  
-If you want, I can generate a ready‑to‑use `LICENSE` file.
-
----
-
 ## Citation
 
 If you use this code in academic work, please cite this repository.
